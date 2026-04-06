@@ -23,7 +23,7 @@ dependencies = [
     # Basic
     "mjai~=0.2.1",
     "loguru~=0.7.0",
-    "requests~=2.32.0",
+    "requests~=2.33.1",
     "jsonschema~=4.26.0",
     # Majsoul
     "protobuf~=6.33.0",
